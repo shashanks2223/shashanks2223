@@ -124,9 +124,9 @@ Git • GitHub • VS Code • Postman • Linux • Docker (Learning)
 
 ## 📫 Connect With Me
 
-* 💼 LinkedIn: https://linkedin.com/in/your-linkedin
-* 📧 Email: [your-email@example.com](mailto:your-email@example.com)
-* 🌐 Portfolio: Coming Soon
+* 💼 LinkedIn: https://linkedin.com/in/shashank-s-kashyap
+* 📧 Email: shashankskashyap22@gmail.com
+
 
 ---
 
