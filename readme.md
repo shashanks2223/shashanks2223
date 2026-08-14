@@ -50,7 +50,7 @@ I design and build intelligent, scalable software solutions. My work bridges the
 
 * **Key Features**:
   * **Asynchronous Processing**: Uses Celery and Redis to run CPU-intensive processing tasks in the background.
-  * **6-Core Analysis Services**: Implements blur checks (Laplacian variance), brightness levels, duplicate detection (Perceptual Hashing), and Tesseract OCR validation.
+  * **6-Core Analysis Checks**: Implements blur checks (Laplacian variance), brightness levels, duplicate detection (Perceptual Hashing), and Tesseract OCR validation.
   * **Gemini Fallback**: Calls the Gemini 2.5 Flash API as an intelligent OCR recovery method when confidence thresholds fail.
   * **Real-time Monitoring**: React web dashboard to drag-and-drop uploads and inspect queue health states.
 * **Tech Stack**: `React` • `TypeScript` • `FastAPI` • `PostgreSQL` • `Redis` • `Celery` • `Docker` • `OpenCV` • `Tesseract OCR` • `Google Gemini`
@@ -117,11 +117,11 @@ I design and build intelligent, scalable software solutions. My work bridges the
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shashanks2223&show_icons=true&theme=tokyonight&hide_border=true" alt="Shashank's GitHub stats" height="170em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashanks2223&layout=compact&theme=tokyonight&hide_border=true" alt="Shashank's top languages" height="170em" />
+  <img src="https://github-stats-extended.vercel.app/api?username=shashanks2223&show_icons=true&theme=tokyonight&hide_border=true" alt="Shashank's GitHub stats" height="170em" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shashanks2223&layout=compact&theme=tokyonight&hide_border=true" alt="Shashank's top languages" height="170em" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shashanks2223&theme=tokyonight&hide_border=true" alt="Shashank's GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=shashanks2223&theme=tokyonight&hide_border=true" alt="Shashank's GitHub streak" />
 </p>
 
 ---
@@ -129,3 +129,13 @@ I design and build intelligent, scalable software solutions. My work bridges the
 ## 🤝 Connect With Me
 
 <p align="left">
+  <a href="https://linkedin.com/in/shashank-s-kashyap" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:shashankskashyap22@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/shashanks2223" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
