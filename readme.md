@@ -1,194 +1,131 @@
-# 🚀 Hey, I'm Shashank S Kashyap
+# 👋 Hey, I'm Shashank S Kashyap
 
-**Computer Science & Information Technology Student @ REVA University • AI Engineer • Full-Stack Developer • Open Source Enthusiast**
+## 🤖 AI Engineer • Full-Stack Developer • Backend Engineer
 
----
+I build AI-powered applications, intelligent backend systems, and full-stack products using LLMs, RAG, FastAPI, React, and modern cloud technologies.
 
-# 👨‍💻 About Me
-
-🎓 B.Tech in Computer Science & Information Technology at REVA University (2027)
-
-💡 Passionate about Artificial Intelligence, Backend Development, and Scalable Systems
-
-🤖 Building production-ready AI applications using LLMs, RAG, LangChain, LangGraph, FastAPI, and modern cloud technologies
-
-💻 Interested in Backend Engineering, System Design, Distributed Systems, and DevOps
-
-📈 Solving Data Structures & Algorithms problems regularly on LeetCode
-
-🏆 Microsoft Ideathon Winner
-
-🌱 Currently exploring AI Agents, Model Context Protocol (MCP), Docker, Kubernetes, and Cloud Infrastructure
-
-🎯 Goal: Become a Software Development Engineer (SDE) specializing in AI and Distributed Systems
+* 🎓 **B.Tech in Computer Science & Information Technology** @ REVA University (2027)
+* 🏆 **Microsoft Ideathon Winner**
+* 🤖 **Building AI & GenAI Applications** (LangChain, LangGraph, Gemini)
+* 💻 **Backend + Full-Stack Development** (FastAPI, React, TypeScript, PostgreSQL)
+* 🌱 **Exploring AI Agents, MCP & Distributed Systems**
 
 ---
 
-# 🚀 Featured Projects
+### 👨‍💻 About Me
 
-## 🤖 CodePilot AI ⭐
+I design and build intelligent, scalable software solutions. My work bridges the gap between Generative AI and robust system engineering, creating full-stack applications that leverage large language models, agentic workflows, and distributed backends.
 
-**AI-powered GitHub Pull Request Review Platform**
-
-A production-ready AI platform that automatically reviews GitHub Pull Requests, detects bugs, identifies security issues, suggests optimizations, generates documentation, and creates unit tests using Large Language Models.
-
-**Features**
-
-* GitHub OAuth Authentication
-* AI Pull Request Reviews
-* Inline Code Suggestions
-* AI Chat with Pull Requests
-* Documentation Generator
-* Unit Test Generator
-* Repository Analytics
-* Review History Dashboard
-* Dockerized Deployment
-
-**Tech Stack**
-
-React • TypeScript • FastAPI • PostgreSQL • Redis • Docker • LangChain • Google Gemini • GitHub API • JWT
+**Focus:** AI Engineering • Backend Systems • Full-Stack Development • Distributed Systems
 
 ---
 
-## ⚖️ LegalVoice
+## 🚀 Featured Projects
 
-AI-powered legal assistant using Retrieval-Augmented Generation (RAG) that enables users to upload legal documents and receive context-aware responses with semantic search.
+### 🤖 [CodePilot AI](https://github.com/shashanks2223/Codepilot-AI)
+> AI-powered GitHub Pull Request Review Platform that analyzes code changes, identifies bugs and security issues, suggests improvements, and generates documentation and unit tests using LLMs.
 
-**Tech:** Python • LangChain • FAISS • Google Gemini • Streamlit
+* **Key Features**:
+  * **Automated PR Analysis**: Reviews code changes and provides inline code recommendations.
+  * **Interactive PR Chat**: Offers a conversational assistant scoped directly to pull request contents.
+  * **Unit Test & Doc Generation**: Auto-generates testing scripts and code documentation.
+  * **Review History & Analytics**: Dashboard mapping out historical reviews and repository quality over time.
+* **Tech Stack**: `React` • `TypeScript` • `FastAPI` • `PostgreSQL` • `Redis` • `Docker` • `LangChain` • `Google Gemini` • `GitHub API` • `JWT`
 
----
+<br>
 
-## 🧠 AI Maintenance Reporter
+### 📊 [Luminous BI](https://github.com/shashanks2223/Luminous-BI)
+> Conversational Business Intelligence platform that allows users to upload CSV data, ask questions in natural language, generate SQL queries, visualize insights, and perform what-if analysis.
 
-An intelligent campus maintenance system that detects infrastructure issues from uploaded images and automatically creates maintenance tickets using AI workflows.
+* **Key Features**:
+  * **Conversational Querying**: Ask questions of CSV data in plain natural language.
+  * **Auto-SQL Generation**: Converts questions to valid SQL queries, executes them, and formats results.
+  * **Dynamic Visualizations**: Automatically generates insights charts for data interpretation.
+* **Tech Stack**: `Python` • `FastAPI` • `React` • `TypeScript` • `Gemini` • `SQLAlchemy` • `PostgreSQL` • `Recharts`
 
-**Tech:** FastAPI • Gemini AI • LangGraph • JWT • SQLite
+<br>
 
----
+### 🔍 [AutoVerity](https://github.com/shashanks2223/AutoVerity)
+> Intelligent Media Processing Pipeline that processes field-uploaded images, stores metadata, and runs asynchronous analysis checks (blur, brightness, duplicates, OCR) using a distributed worker architecture.
 
-## 📊 Kosh Sales Grow
+* **Key Features**:
+  * **Asynchronous Processing**: Uses Celery and Redis to run CPU-intensive processing tasks in the background.
+  * **6-Core Analysis Services**: Implements blur checks (Laplacian variance), brightness levels, duplicate detection (Perceptual Hashing), and Tesseract OCR validation.
+  * **Gemini Fallback**: Calls the Gemini 2.5 Flash API as an intelligent OCR recovery method when confidence thresholds fail.
+  * **Real-time Monitoring**: React web dashboard to drag-and-drop uploads and inspect queue health states.
+* **Tech Stack**: `React` • `TypeScript` • `FastAPI` • `PostgreSQL` • `Redis` • `Celery` • `Docker` • `OpenCV` • `Tesseract OCR` • `Google Gemini`
 
-Full-stack sales management platform for managing products, customers, inventory, and sales analytics.
+<br>
 
-**Tech:** React • Node.js • Express • MongoDB
+### 🧠 [AI Maintenance Reporter](https://github.com/shashanks2223/AI-Maintenance-Reporter)
+> AI-powered campus maintenance platform that analyzes uploaded images, detects infrastructure issues, and automatically generates maintenance tickets.
 
----
+* **Key Features**:
+  * **Multimodal Detection**: Analyzes uploaded infrastructure images to detect maintenance issues.
+  * **Automated Ticketing**: Dynamically structures maintenance tickets and routes them into workflows.
+  * **Secured System**: Features secure JWT user authentication and role management.
+* **Tech Stack**: `FastAPI` • `Gemini AI` • `LangGraph` • `JWT` • `SQLite`
 
-## 🐦 Twitter Sentiment Analysis
+<br>
 
-Machine Learning application that classifies tweets into Positive, Negative, or Neutral sentiments using Natural Language Processing.
+### ⚖️ [LegalVoice](https://github.com/shashanks2223/Legal-Voice)
+> RAG-powered legal document assistant that enables users to upload documents, perform semantic search, and interact with legal content using Generative AI.
 
-**Tech:** Python • Scikit-learn • NLTK • Pandas
-
----
-
-# 💻 Tech Stack
-
-### Languages
-
-Python • Java • JavaScript • TypeScript • SQL
-
-### Frontend
-
-React • TypeScript • Tailwind CSS • HTML • CSS
-
-### Backend
-
-FastAPI • Node.js • Express.js • REST APIs
-
-### AI / Machine Learning
-
-LangChain • LangGraph • Google Gemini • Hugging Face • FAISS • RAG • AI Agents • Scikit-learn • Pandas • NumPy
-
-### Databases
-
-PostgreSQL • MongoDB • MySQL • SQLite • Redis
-
-### DevOps & Cloud
-
-Docker • Docker Compose • GitHub Actions • Linux • Nginx
-
-### Tools
-
-Git • GitHub • VS Code • Postman
+* **Key Features**:
+  * **Semantic Document Search**: Performs contextual vector searches over legal materials using FAISS.
+  * **RAG Q&A Pipeline**: Generates highly accurate answers anchored strictly to document context.
+* **Tech Stack**: `Python` • `LangChain` • `FAISS` • `Google Gemini` • `Streamlit` • `Hugging Face`
 
 ---
 
-# 📈 Current Focus
+## 💻 Other Projects
 
-🚀 Building Production-Ready AI SaaS Applications
-
-🧠 Agentic AI & Multi-Agent Systems
-
-⚙️ System Design & Distributed Systems
-
-☁️ Docker, Kubernetes & Cloud Deployment
-
-📚 Advanced DSA & Competitive Programming
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Kosh Sales Grow** | Full-stack sales, customer, inventory, and analytics management dashboard. | `React` • `Node.js` • `Express.js` • `MongoDB` | [GitHub](https://github.com/shashanks2223/Kosh-Sales-Grow) |
+| **Twitter Sentiment Analysis** | Machine Learning pipeline classifying tweet sentiment (Positive, Negative, Neutral) using NLP. | `Python` • `Scikit-learn` • `NLTK` • `Pandas` | [GitHub](https://github.com/shashanks2223/Twitter-Sentimental-Analysis) |
 
 ---
 
-# 🏆 Achievements
+## 🛠️ Tech Stack
 
-🥇 Microsoft Ideathon Winner
-
-💡 Smart India Hackathon Participant
-
-💻 Active LeetCode Problem Solver
-
-🤝 Event Management Coordinator & Volunteer
-
----
-
-# 🌱 Currently Learning
-
-* Model Context Protocol (MCP)
-* Kubernetes
-* Distributed Systems
-* Cloud Computing
-* AI Agents
-* CI/CD Pipelines
-* System Design
+* **Languages:** `Python` • `Java` • `JavaScript` • `TypeScript` • `SQL`
+* **AI & Machine Learning:** `LangChain` • `LangGraph` • `Google Gemini` • `RAG` • `FAISS` • `Hugging Face` • `AI Agents` • `OpenCV` • `Tesseract OCR` • `Scikit-learn` • `Pandas` • `NumPy`
+* **Frontend:** `React` • `TypeScript` • `Tailwind CSS` • `HTML5` • `CSS3`
+* **Backend:** `FastAPI` • `Node.js` • `Express.js` • `Celery` • `REST APIs`
+* **Databases:** `PostgreSQL` • `MongoDB` • `MySQL` • `SQLite` • `Redis`
+* **DevOps & Cloud:** `Docker` • `Docker Compose` • `GitHub Actions` • `Linux` • `Nginx`
+* **Tools:** `Git` • `GitHub` • `Postman`
 
 ---
 
-# 📫 Connect With Me
+## 🎯 Currently Exploring
 
-💼 LinkedIn: https://linkedin.com/in/shashank-s-kashyap
-
-📧 Email: [shashankskashyap22@gmail.com](mailto:shashankskashyap22@gmail.com)
-
----
-
-# ⚡ Fun Fact
-
-> "I enjoy building production-ready AI software that solves real-world problems, and I believe the best way to learn is by shipping projects."
+* **Agentic AI:** Advanced Multi-Agent Orchestration & Workflows (LangGraph)
+* **Model Context Protocol (MCP):** Standardizing communication between AI models and local/remote tools
+* **System Design & Cloud:** Distributed Architecture, Kubernetes, Cloud Computing, and CI/CD pipelines
 
 ---
 
-# 📊 GitHub Stats
+## 🏆 Achievements
+
+* 🥇 **Microsoft Ideathon Winner**
+* 💡 **Smart India Hackathon Participant**
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=shashanks2223&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashanks2223&layout=compact&theme=tokyonight&hide_border=true"/>
-
+  <img src="https://github-readme-stats.vercel.app/api?username=shashanks2223&show_icons=true&theme=tokyonight&hide_border=true" alt="Shashank's GitHub stats" height="170em" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashanks2223&layout=compact&theme=tokyonight&hide_border=true" alt="Shashank's top languages" height="170em" />
 </p>
-
 <p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shashanks2223&theme=tokyonight&hide_border=true"/>
-
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shashanks2223&theme=tokyonight&hide_border=true" alt="Shashank's GitHub streak" />
 </p>
-
 
 ---
 
-⭐ **Thanks for visiting my profile! Feel free to explore my repositories, leave a ⭐, and connect with me.**
+## 🤝 Connect With Me
 
-
-
-
-
-
+<p align="left">
